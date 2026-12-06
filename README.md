@@ -56,7 +56,7 @@ Replace the Q7 filename with the required source file for another question.
 
 ## Demonstration mode
 
-Each program includes a demonstration option that runs a prepared sequence of operations. Use it to understand the flow and to capture a terminal demonstration. Check the matching question guide for the exact menu option.
+Each program includes a built-in demonstration that runs a prepared sequence of operations. Use it to understand the flow and capture a terminal demonstration. The exact menu option is listed in the matching question guide. You can also run all four demonstrations with `make demos`.
 
 ## Repository layout
 
