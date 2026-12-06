@@ -62,7 +62,7 @@ DISCHARGE(patient)
 
 Run the program and choose **6 — Run 15+ operation demo**. It registers eight sample patients with different departments and emergency levels. Limited beds cause some patients to wait. The demo then discharges patients and calls the waiting-patient allocator after each release. Finally, it prints patient status, department-wise waiting lists, bed occupancy and resource utilization.
 
-The demonstration reports eight initial admissions, four discharges and subsequent waiting-list allocations. Use the normal menu to register a patient, discharge a patient, assign an ambulance and view reports.
+The demonstration registers eight patients, then performs four discharges and subsequent waiting-list allocations. Use the normal menu to register a patient, discharge a patient, assign an ambulance and view reports.
 
 ## 7. Time and space complexity
 
