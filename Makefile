@@ -2,10 +2,10 @@ CC = gcc
 CFLAGS = -std=c11 -Wall -Wextra -Wpedantic -O2
 BUILD_DIR = build
 
-Q7 = $(BUILD_DIR)/q7_forensic
-Q8 = $(BUILD_DIR)/q8_traffic
-Q9 = $(BUILD_DIR)/q9_undo_redo
-Q10 = $(BUILD_DIR)/q10_hospital
+Q7 = $(BUILD_DIR)/q7
+Q8 = $(BUILD_DIR)/q8
+Q9 = $(BUILD_DIR)/q9
+Q10 = $(BUILD_DIR)/q10
 
 .PHONY: all clean demos q7 q8 q9 q10
 
