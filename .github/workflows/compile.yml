@@ -1,4 +1,4 @@
-name: Compile C programs
+name: Compile and demonstrate C programs
 
 on:
   push:
@@ -16,5 +16,11 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y build-essential
 
-      - name: Compile all assignment programs
+      - name: Compile all ten assignment programs
         run: make all
+
+      - name: Run built-in demonstrations
+        run: |
+          set -o pipefail
+          make demos > demo-output.txt
+          tail -n 80 demo-output.txt
